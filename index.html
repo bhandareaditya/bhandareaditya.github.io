@@ -291,18 +291,20 @@ footer{padding:40px 0 56px;font-size:14px;color:var(--muted)}
 .mt.cert{min-height:0;flex-direction:row;align-items:baseline;gap:16px;flex-wrap:wrap;padding:24px 26px}
 .mt.cert .cl{color:var(--muted);font-size:17px}
 .mt.cert .cn{font:700 clamp(26px,3vw,36px)/1.1 var(--display);letter-spacing:-.02em}
-.mt.feat{background:var(--ink);color:#fff;border:0;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:center;min-height:0}
+.mt.feat{background:var(--ink);color:#fff;border:0;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:center;min-height:0}
 .mt.feat .fmain{display:flex;flex-direction:column;gap:12px}
 .mt.feat .ftop{display:flex;align-items:center;gap:10px}
 .mt.feat .mw{color:var(--sun)}
 .mt.feat h3{margin:0;font:700 clamp(24px,2.6vw,34px)/1.15 var(--display);letter-spacing:-.02em}
 .mt.feat p{opacity:.85}
-.fstats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:6px}
+.fphoto{margin:0;border-radius:18px;overflow:hidden;height:100%;min-height:300px;max-height:380px}
+.fphoto img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}
 .fstats div{background:rgba(255,255,255,.08);border-radius:16px;padding:16px 18px}
 .fstats b{display:block;font:700 clamp(26px,2.8vw,38px)/1 var(--display);color:var(--sun);letter-spacing:-.02em}
 .fstats span{display:block;margin-top:6px;font-size:13px;opacity:.8}
-@media (max-width:860px){.mt.feat{grid-template-columns:1fr;gap:18px}}
-@media (max-width:560px){.mt.feat h3{font-size:21px}.fstats{gap:8px}.fstats div{padding:12px 14px}.fstats b{font-size:24px}}
+@media (max-width:860px){.mt.feat{grid-template-columns:1fr;gap:18px}.fphoto{min-height:0;height:300px}}
+@media (max-width:560px){.mt.feat h3{font-size:21px}.fstats{gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}.fphoto{height:260px}.fstats div{padding:12px 14px}.fstats b{font-size:20px}.fstats span{font-size:11px}}
 
 /* ===== compact layout ===== */
 body{font-size:16px}
@@ -405,7 +407,7 @@ section{padding:60px 0 0}
 @media (max-width:680px){.toprooms{grid-template-columns:1fr 1fr;gap:10px}.toprooms figure{height:200px}.toprooms b{font-size:14px}.toprooms span{font-size:12px}}
 
 /* photos */
-.photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.photos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
 .photos figure{margin:0;position:relative;height:240px;border-radius:16px;overflow:hidden}
 .photos img{width:100%;height:100%;object-fit:cover}
 .photos figcaption{position:absolute;inset:auto 0 0 0;padding:34px 12px 10px;background:linear-gradient(transparent,rgba(10,18,34,.88));color:#fff}
@@ -609,7 +611,7 @@ section{padding-top:44px}
 <div class="mt ink"><b class="n">1 / 327</b><p>Founding President, Spirituality Club, Masters’ Union</p></div>
 <div class="mt sky"><b class="n">325</b><p>GRE score out of 340</p></div>
 </div>
-<div class="ms-row"><div class="mt win feat"><div class="fmain"><div class="ftop"><svg class="trophy" viewBox="0 0 48 48"><path d="M14 8h20v10a10 10 0 0 1-20 0zM14 12H7v3a7 7 0 0 0 7 7M34 12h7v3a7 7 0 0 1-7 7M24 28v8M16 40h16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b class="mw">1st Place</b></div><h3>Sankalp by Satin Finserv: The Climate Edition 2026</h3><p>Won the Student Track at the Grand Finale in Gurugram with Raakh, our venture that turns rice husk ash into income. Finalists included teams from IIM Ahmedabad, XLRI, IIT Patna and IRMA, judged by a jury that included Sulajja Motwani (Kinetic Green) and Ram Gopal (former CEO, Barclays India).</p></div><div class="fstats"><div><b>17,000+</b><span>registrations</span></div><div><b>1,000+</b><span>teams competed</span></div><div><b>Top 14</b><span>national finalists</span></div><div><b>₹30L+</b><span>prize pool</span></div></div></div></div>
+<div class="ms-row"><div class="mt win feat"><div class="fmain"><div class="ftop"><svg class="trophy" viewBox="0 0 48 48"><path d="M14 8h20v10a10 10 0 0 1-20 0zM14 12H7v3a7 7 0 0 0 7 7M34 12h7v3a7 7 0 0 1-7 7M24 28v8M16 40h16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b class="mw">1st Place</b></div><h3>Sankalp by Satin Finserv: The Climate Edition 2026</h3><p>Won the Student Track with Raakh, our rice husk ash venture, against finalists from IIM Ahmedabad, XLRI, IIT Patna and IRMA.</p><div class="fstats"><div><b>17,000+</b><span>registrations</span></div><div><b>1,000+</b><span>teams competed</span></div><div><b>Top 14</b><span>national finalists</span></div></div></div><figure class="fphoto"><img src="sankalp-win.jpg" alt="Aditya Bhandare and Naveen Narayanasetty receiving the Sankalp 1st place cheque from Pramod Marar, MD and CEO, Satin Finserv" loading="lazy"></figure></div></div>
 <div class="ms-row ms-4">
 <div class="mt win"><svg class="trophy" viewBox="0 0 48 48"><path d="M14 8h20v10a10 10 0 0 1-20 0zM14 12H7v3a7 7 0 0 0 7 7M34 12h7v3a7 7 0 0 1-7 7M24 28v8M16 40h16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b class="mw">Winner</b><p>NASPAA-Batten International Policy Competition</p></div><div class="mt win"><svg class="trophy" viewBox="0 0 48 48"><path d="M14 8h20v10a10 10 0 0 1-20 0zM14 12H7v3a7 7 0 0 0 7 7M34 12h7v3a7 7 0 0 1-7 7M24 28v8M16 40h16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b class="mw">Winner</b><p>Zero to Alpha Founder Sprint, 2025</p></div><div class="mt win"><svg class="trophy" viewBox="0 0 48 48"><path d="M14 8h20v10a10 10 0 0 1-20 0zM14 12H7v3a7 7 0 0 0 7 7M34 12h7v3a7 7 0 0 1-7 7M24 28v8M16 40h16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b class="mw">Winner</b><p>Data Visualization One-Day Challenge, 2025</p></div><div class="mt win"><svg class="trophy" viewBox="0 0 48 48"><path d="M14 8h20v10a10 10 0 0 1-20 0zM14 12H7v3a7 7 0 0 0 7 7M34 12h7v3a7 7 0 0 1-7 7M24 28v8M16 40h16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b class="mw">Finalist</b><p>Top 2 of 400+ teams, Sasyaniti, IIM Visakhapatnam x Arya.ag</p></div>
 </div>
@@ -642,6 +644,7 @@ section{padding-top:44px}
 <section id="desk"><div class="wrap">
 <div class="shead"><h2>In the field, on stage, in the room</h2></div>
 <div class="photos">
+<figure><img src="sankalp-win.jpg" alt="Receiving the Sankalp 1st place cheque" style="object-position:center 30%"><figcaption><b>1st place, Sankalp by Satin Finserv</b><span>With Pramod Marar, MD and CEO, and teammate Naveen, Dec 2026</span></figcaption></figure>
 <figure><img src="hebrew-university.jpg" alt="Honoured by the Israeli delegation" style="object-position:center 40%"><figcaption><b>Honoured by the Israeli delegation</b><span>Hebrew University programme with Govt of Karnataka, 2022</span></figcaption></figure>
 <figure><img src="field-research.jpg" alt="On-ground market research" style="object-position:center 40%"><figcaption><b>On-ground market research</b><span>Understanding the customer first-hand</span></figcaption></figure>
 <figure><img src="data-viz-award.jpg" alt="Data Visualisation One Day Challenge" style="object-position:center 35%"><figcaption><b>Data Visualisation One Day Challenge</b><span>Masters’ Union x Har Ghar Puja, Nov 2025</span></figcaption></figure>
